@@ -176,4 +176,4 @@ python3 visualise.py
 ---
 
 *Companion project to [Guardian Content Performance Dashboard]
-(https://github.com/shruti154/guardian-content-dashboard)*
+(https://github.com/ShrutiM19/guardian-content-dashboard)*
